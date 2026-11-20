@@ -24,3 +24,18 @@
 
     document.write(scripts.map((src) => `<script src="${base}${src}"></script>`).join(''));
 })();
+
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("securityWarning");
+    const closeBtn = document.getElementById("securityWarningClose");
+
+    if (!modal || !closeBtn) return;
+
+    modal.classList.add("is-visible");
+    document.body.classList.add("security-warning-open");
+
+    closeBtn.addEventListener("click", () => {
+        modal.classList.remove("is-visible");
+        document.body.classList.remove("security-warning-open");
+    });
+});
