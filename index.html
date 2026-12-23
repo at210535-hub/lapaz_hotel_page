@@ -134,6 +134,7 @@
             <b></b><b></b><b></b>
         </div>
     </nav>
+    <main>
 
     <div class="m-nav" id="mNav">
         <a href="#about" onclick="closeMenu()">Giới thiệu</a>
@@ -542,22 +543,22 @@
                 </div>
 
                 <div class="cafe-menu-tabs" role="tablist" aria-label="Nhóm menu cafe">
-                    <button class="cafe-menu-tab is-active" type="button" data-cafe-tab="coffee"
+                    <button class="cafe-menu-tab is-active" type="button" role="tab" aria-selected="true" data-cafe-tab="coffee"
                         data-product-key="coffee">Cà phê</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="matcha"
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="matcha"
                         data-product-key="matcha">Matcha</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="tea" data-product-key="tea">Trà</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="juice" data-product-key="juice">Nước hoa
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="tea" data-product-key="tea">Trà</button>
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="juice" data-product-key="juice">Nước hoa
                         quả</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="smoothie"
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="smoothie"
                         data-product-key="smoothie">Sinh tố</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="milk-tea" data-product-key="milk-tea">Trà
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="milk-tea" data-product-key="milk-tea">Trà
                         sữa</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="dessert"
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="dessert"
                         data-product-key="dessert">Pudding</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="topping"
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="topping"
                         data-product-key="topping">Topping</button>
-                    <button class="cafe-menu-tab" type="button" data-cafe-tab="yogurt" data-product-key="yogurt">Sữa
+                    <button class="cafe-menu-tab" type="button" role="tab" aria-selected="false" data-cafe-tab="yogurt" data-product-key="yogurt">Sữa
                         chua & đá xay</button>
                 </div>
 
@@ -1063,6 +1064,7 @@
     </section>
     <div><br><br></div>
     <!-- FOOTER -->
+    </main>
     <footer>
         <div class="footer-top">
             <div class="footer-brand">
@@ -1076,7 +1078,7 @@
                 </p>
             </div>
             <div class="fcol">
-                <h4>Khách sạn</h4>
+                <h3>Khách sạn</h3>
                 <ul>
                     <li><a href="#rooms">Phòng Standard</a></li>
                     <li><a href="#rooms">Phòng Deluxe</a></li>
@@ -1084,7 +1086,7 @@
                 </ul>
             </div>
             <div class="fcol">
-                <h4>Quán Cafe</h4>
+                <h3>Quán Cafe</h3>
                 <ul>
                     <li><a href="#cafe" data-cafe-jump="coffee">Cà phê</a></li>
                     <li><a href="#cafe" data-cafe-jump="juice">Nước hoa quả</a></li>
@@ -1092,7 +1094,7 @@
                 </ul>
             </div>
             <div class="fcol">
-                <h4>Thông tin</h4>
+                <h3>Thông tin</h3>
                 <ul>
                     <li><a href="#attractions">Tham quan</a></li>
                     <li><a href="#directions">Đường đến</a></li>
