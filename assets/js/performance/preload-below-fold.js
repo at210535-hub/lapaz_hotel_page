@@ -6,16 +6,16 @@ function goToCafeTab(tabId) {
 
 (function preloadBelowFold() {
     const GROUP3 = [
-        'photos/phong_2_giuong.webp',
-        'photos/phong_1_giuong.webp',
+        'assets/images/rooms/phong_2_giuong.webp',
+        'assets/images/rooms/phong_1_giuong.webp',
         'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80&auto=format&fit=crop',
-        'photos/kim_boi.webp',
-        'photos/thac_may.webp',
-        'photos/cuc_phuong.webp',
-        'photos/trang_an.webp',
-        'photos/chua_hang.webp',
-        'photos/chua_tac_duc.webp',
-        'photos/suoi_ca_cam_thuy.webp',
+        'assets/images/attractions/kim_boi.webp',
+        'assets/images/attractions/thac_may.webp',
+        'assets/images/attractions/cuc_phuong.webp',
+        'assets/images/attractions/trang_an.webp',
+        'assets/images/attractions/chua_hang.webp',
+        'assets/images/attractions/chua_tac_duc.webp',
+        'assets/images/attractions/suoi_ca_cam_thuy.webp',
     ];
 
     const heroImg = document.querySelector('.hero-img-wrap img');
