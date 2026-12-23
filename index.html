@@ -105,68 +105,81 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/bundle.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "La Paz Hotel & Coffee",
+  "url": "https://lapazyenthuy.com/",
+  "logo": "https://lapazyenthuy.com/logo_lapaz.webp",
+  "image": "https://lapazyenthuy.com/assets/images/gallery/hero_1.webp",
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Cafe", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Free Parking", "value": true }
+  ]
+}
+</script>
 </head>
 
 <body>
 
-    
-<div id="securityWarning" class="security-warning">
-    <div class="security-warning__overlay"></div>
 
-    <div class="security-warning__modal" role="dialog"
-        aria-modal="true" aria-labelledby="securityWarningTitle">
+    <div id="securityWarning" class="security-warning">
+        <div class="security-warning__overlay"></div>
 
-        <div class="security-warning__icon">
-            <span>i</span>
+        <div class="security-warning__modal" role="dialog" aria-modal="true" aria-labelledby="securityWarningTitle">
+
+            <div class="security-warning__icon">
+                <span>i</span>
+            </div>
+
+            <p class="security-warning__eyebrow">
+                LA PAZ HOTEL & COFFEE
+            </p>
+
+            <h2 id="securityWarningTitle">
+                THÔNG TIN<br>
+                HỖ TRỢ ĐẶT PHÒNG
+            </h2>
+
+            <p class="security-warning__intro">
+                Để được tư vấn thông tin phòng nghỉ, giá phòng và hỗ trợ
+                đặt phòng chính xác, Quý khách vui lòng liên hệ trực tiếp
+                với La Paz Hotel & Coffee qua các kênh thông tin chính thức dưới đây.
+            </p>
+
+            <div class="security-warning__contacts">
+                <p>KÊNH LIÊN HỆ ĐẶT PHÒNG</p>
+
+                <a href="tel:0846208028">
+                    Lễ tân: <strong>0846 208 028</strong>
+                </a>
+
+                <a href="tel:0912680203">
+                    Hotline: <strong>0912 680 203</strong>
+                </a>
+
+                <a href="https://zalo.me/0912680203" target="_blank" rel="noopener noreferrer">
+                    Zalo: <strong>0912 680 203</strong>
+                </a>
+            </div>
+
+            <p class="security-warning__intro">
+                Quý khách vui lòng xác nhận thông tin đặt phòng và
+                thông tin thanh toán qua các kênh liên hệ chính thức
+                của khách sạn trước khi thực hiện giao dịch.
+            </p>
+
+            <button id="securityWarningClose" type="button">
+                TÔI ĐÃ HIỂU – TIẾP TỤC TRUY CẬP
+            </button>
+
+            <p class="security-warning__footer">
+                La Paz Hotel & Coffee rất hân hạnh được phục vụ Quý khách!
+            </p>
         </div>
-
-        <p class="security-warning__eyebrow">
-            LA PAZ HOTEL & COFFEE
-        </p>
-
-        <h2 id="securityWarningTitle">
-            THÔNG TIN<br>
-            HỖ TRỢ ĐẶT PHÒNG
-        </h2>
-
-        <p class="security-warning__intro">
-            Để được tư vấn thông tin phòng nghỉ, giá phòng và hỗ trợ
-            đặt phòng chính xác, Quý khách vui lòng liên hệ trực tiếp
-            với La Paz Hotel & Coffee qua các kênh thông tin chính thức dưới đây.
-        </p>
-
-        <div class="security-warning__contacts">
-            <p>KÊNH LIÊN HỆ ĐẶT PHÒNG</p>
-
-            <a href="tel:0846208028">
-                Lễ tân: <strong>0846 208 028</strong>
-            </a>
-
-            <a href="tel:0912680203">
-                Hotline: <strong>0912 680 203</strong>
-            </a>
-
-            <a href="https://zalo.me/0912680203"
-                target="_blank" rel="noopener noreferrer">
-                Zalo: <strong>0912 680 203</strong>
-            </a>
-        </div>
-
-        <p class="security-warning__intro">
-            Quý khách vui lòng xác nhận thông tin đặt phòng và
-            thông tin thanh toán qua các kênh liên hệ chính thức
-            của khách sạn trước khi thực hiện giao dịch.
-        </p>
-
-        <button id="securityWarningClose" type="button">
-            TÔI ĐÃ HIỂU – TIẾP TỤC TRUY CẬP
-        </button>
-
-        <p class="security-warning__footer">
-            La Paz Hotel & Coffee rất hân hạnh được phục vụ Quý khách!
-        </p>
     </div>
-</div>
 
 
     <!-- NAV -->
@@ -285,8 +298,8 @@
                     srcset="assets/images/gallery/hero_3_sm.webp 480w, assets/images/gallery/hero_3.webp 800w"
                     sizes="50vw" alt="La Paz Hotel phòng nghỉ" width="800" height="533">
                 <img decoding="async" src="assets/images/hotel/2_sm.webp"
-                    srcset="assets/images/hotel/2_sm.webp 480w, assets/images/hotel/2.webp 800w"
-                    sizes="50vw" alt="La Paz Hotel sân vườn" width="800" height="533">
+                    srcset="assets/images/hotel/2_sm.webp 480w, assets/images/hotel/2.webp 800w" sizes="50vw"
+                    alt="La Paz Hotel sân vườn" width="800" height="533">
             </div>
             <div class="reveal reveal-delay-1">
                 <p style="margin-top:1.4rem">Các dịch vụ và tiện ích trong khuôn viên La Paz Hotel & Coffee:</p>
@@ -746,10 +759,10 @@
                                     data-title="Sữa tươi trân châu đường đen / Thạch"
                                     data-caption="Sữa tươi béo thơm, thêm trân châu hoặc thạch." data-price="25k"><span
                                         class="cmi-name">Sữa tươi trân châu đường đen / Thạch</span>
-                                <button class="cafe-menu-card" type="button" data-product-key="milk-tea"
-                                    data-title="Trà sữa matcha"
-                                    data-caption="Matcha trong nền trà sữa, vị xanh thơm dịu." data-price="30k"><span
-                                        class="cmi-name">Trà sữa matcha</span></button>
+                                    <button class="cafe-menu-card" type="button" data-product-key="milk-tea"
+                                        data-title="Trà sữa matcha"
+                                        data-caption="Matcha trong nền trà sữa, vị xanh thơm dịu."
+                                        data-price="30k"><span class="cmi-name">Trà sữa matcha</span></button>
                             </div>
                         </article>
                     </div>
