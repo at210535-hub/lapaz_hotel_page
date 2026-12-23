@@ -31,8 +31,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!modal || !closeBtn) return;
 
-    modal.classList.add("is-visible");
-    document.body.classList.add("security-warning-open");
+    setTimeout(() => {
+        modal.classList.add("is-visible");
+        document.body.classList.add("security-warning-open");
+    }, 3500);
 
     closeBtn.addEventListener("click", () => {
         modal.classList.remove("is-visible");
